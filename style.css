@@ -1,0 +1,21 @@
+    <style>
+
+article , h3 , p , h2{
+color: white;
+}
+
+h1{
+color: red;
+
+}
+article{background:url("backgroundpc.jpg");}
+footer{background:url("backgroundpc.jpg")}
+footer p{padding: 7.5px;}
+nav p {color: lightskyblue;}
+
+.link1{text-align: center;}
+.link2{text-align: center;}
+
+body{background-color: black;}
+
+    </style>
